@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Water System</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js for graphs -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>💧 Smart Rainwater Recommendation System</h1>
+
+<div class="container">
+    <input type="text" id="city" placeholder="Enter City Name">
+
+    <label>People:</label>
+    <input type="number" id="people">
+
+    <label>Usage per person (L):</label>
+    <input type="number" id="usage" value="135">
+
+    <label>Roof Area (m²):</label>
+    <input type="number" id="area">
+
+    <button onclick="getRainfall()">Fetch Rainfall + Analyze</button>
+</div>
+
+<canvas id="chart" width="400" height="200"></canvas>
+
+<div id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
